@@ -1,0 +1,24 @@
+{
+  "os": "Windows-10-10.0.22631-SP0",
+  "python": "CPython 3.11.13",
+  "startedAt": "2025-10-14T15:55:19.299160Z",
+  "program": "c:\\Users\\rosal\\Documents\\mi-primera-rd\\mi-red-para-predecir-compra-de-casas\\mi-red-definitiva-para-predecir-compra-de-casas.ipynb",
+  "codePath": "mi-red-definitiva-para-predecir-compra-de-casas.ipynb",
+  "codePathLocal": "mi-red-definitiva-para-predecir-compra-de-casas.ipynb",
+  "email": "rosalesaugustomp@gmail.com",
+  "root": "c:\\Users\\rosal\\Documents\\mi-primera-rd\\mi-red-para-predecir-compra-de-casas",
+  "host": "LAPTOP-QUMLO35Q",
+  "executable": "c:\\Users\\rosal\\anaconda3\\envs\\tensor_flow\\python.exe",
+  "cpu_count": 6,
+  "cpu_count_logical": 12,
+  "disk": {
+    "/": {
+      "total": "128849014784",
+      "used": "128194613248"
+    }
+  },
+  "memory": {
+    "total": "16505962496"
+  },
+  "writerId": "kht0h4zj89nomurvu7h3alfbg7cxc1s9"
+}

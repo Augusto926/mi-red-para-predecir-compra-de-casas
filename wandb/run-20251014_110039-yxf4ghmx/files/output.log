@@ -1,0 +1,91 @@
+c:\Users\rosal\anaconda3\envs\tensor_flow\Lib\site-packages\keras\src\layers\core\dense.py:93: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+Epoch 1/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m12s[0m 2ms/step - accuracy: 0.8912 - loss: 0.1107 - val_accuracy: 0.9919 - val_loss: 0.0214
+Epoch 2/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m9s[0m 2ms/step - accuracy: 0.9913 - loss: 0.0194 - val_accuracy: 0.9967 - val_loss: 0.0109
+Epoch 3/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m10s[0m 2ms/step - accuracy: 0.9956 - loss: 0.0119 - val_accuracy: 0.9975 - val_loss: 0.0096
+Epoch 4/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m10s[0m 2ms/step - accuracy: 0.9959 - loss: 0.0105 - val_accuracy: 0.9969 - val_loss: 0.0093
+Epoch 5/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m10s[0m 2ms/step - accuracy: 0.9960 - loss: 0.0098 - val_accuracy: 0.9981 - val_loss: 0.0074
+Epoch 6/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m10s[0m 2ms/step - accuracy: 0.9962 - loss: 0.0092 - val_accuracy: 0.9980 - val_loss: 0.0078
+Epoch 7/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m10s[0m 2ms/step - accuracy: 0.9967 - loss: 0.0086 - val_accuracy: 0.9980 - val_loss: 0.0072
+Epoch 8/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m10s[0m 2ms/step - accuracy: 0.9968 - loss: 0.0083 - val_accuracy: 0.9982 - val_loss: 0.0070
+Epoch 9/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m10s[0m 2ms/step - accuracy: 0.9965 - loss: 0.0086 - val_accuracy: 0.9985 - val_loss: 0.0069
+Epoch 10/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m10s[0m 2ms/step - accuracy: 0.9964 - loss: 0.0084 - val_accuracy: 0.9977 - val_loss: 0.0072
+{"type": "pandas", "supportedEngines": ["pandas"], "rawType": "pandas.core.frame.DataFrame"}
+[{"variableName": "X", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_temp", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_test", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_train", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_val", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "df", "type": "pandas", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "pandas.core.frame.DataFrame"}, {"variableName": "hist_5", "type": "dictionary", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "builtins.dict"}, {"variableName": "historia_10", "type": "dictionary", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "builtins.dict"}, {"variableName": "missing_values", "type": "series", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "pandas.core.series.Series"}, {"variableName": "y", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_temp", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_test", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_train", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_val", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}]
+{"id": "37b13968-3f11-4f95-b74c-67030c994723", "pythonVersion": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]", "isCondaEnv": true, "isPyodideEnv": false, "dependencies": {"installed": {"pandas": "2.3.1"}, "required": {"pandas": "1.2.0"}, "unsatisfied": []}}Los datos se cargaron exitosamente.
+Forma del conjunto de datos: (200000, 25)
+Información del conjunto de datos:
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 200000 entries, 0 to 199999
+Data columns (total 25 columns):
+ #   Column                   Non-Null Count   Dtype
+---  ------                   --------------   -----
+ 0   property_id              200000 non-null  int64
+ 1   country                  200000 non-null  object
+ 2   city                     200000 non-null  object
+ 3   property_type            200000 non-null  object
+ 4   furnishing_status        200000 non-null  object
+ 5   property_size_sqft       200000 non-null  int64
+ 6   price                    200000 non-null  int64
+ 7   constructed_year         200000 non-null  int64
+ 8   previous_owners          200000 non-null  int64
+ 9   rooms                    200000 non-null  int64
+ 10  bathrooms                200000 non-null  int64
+ 11  garage                   200000 non-null  int64
+ 12  garden                   200000 non-null  int64
+ 13  crime_cases_reported     200000 non-null  int64
+ 14  legal_cases_on_property  200000 non-null  int64
+ 15  customer_salary          200000 non-null  int64
+ 16  loan_amount              200000 non-null  int64
+ 17  loan_tenure_years        200000 non-null  int64
+ 18  monthly_expenses         200000 non-null  int64
+ 19  down_payment             200000 non-null  int64
+ 20  emi_to_income_ratio      200000 non-null  float64
+ 21  satisfaction_score       200000 non-null  int64
+ 22  neighbourhood_rating     200000 non-null  int64
+ 23  connectivity_score       200000 non-null  int64
+ 24  decision                 200000 non-null  int64
+dtypes: float64(1), int64(20), object(4)
+memory usage: 38.1+ MB
+Valores faltantes en cada columna:
+property_id                0
+country                    0
+city                       0
+property_type              0
+furnishing_status          0
+property_size_sqft         0
+price                      0
+constructed_year           0
+previous_owners            0
+rooms                      0
+bathrooms                  0
+garage                     0
+garden                     0
+crime_cases_reported       0
+legal_cases_on_property    0
+customer_salary            0
+loan_amount                0
+loan_tenure_years          0
+monthly_expenses           0
+down_payment               0
+emi_to_income_ratio        0
+satisfaction_score         0
+neighbourhood_rating       0
+connectivity_score         0
+decision                   0
+dtype: int64
+(200000, 76)
+Tamaños:
+Entrenamiento: 140000 (70.00%)
+Prueba:       40000 (20.00%)
+Validación:   20000 (10.00%)

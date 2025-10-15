@@ -1,0 +1,13 @@
+{"time":"2025-10-14T11:21:42.9358176-06:00","level":"INFO","msg":"stream: starting","core version":"0.21.4"}
+{"time":"2025-10-14T11:21:43.1396801-06:00","level":"INFO","msg":"stream: created new stream","id":"c9jwk3tg"}
+{"time":"2025-10-14T11:21:43.1396801-06:00","level":"INFO","msg":"stream: started","id":"c9jwk3tg"}
+{"time":"2025-10-14T11:21:43.1396801-06:00","level":"INFO","msg":"writer: started","stream_id":"c9jwk3tg"}
+{"time":"2025-10-14T11:21:43.1396801-06:00","level":"INFO","msg":"handler: started","stream_id":"c9jwk3tg"}
+{"time":"2025-10-14T11:21:43.1402358-06:00","level":"INFO","msg":"sender: started","stream_id":"c9jwk3tg"}
+{"time":"2025-10-14T11:26:55.8185781-06:00","level":"ERROR","msg":"runconsolelogs: failed to write to file: write c:\\Users\\rosal\\Documents\\mi-primera-rd\\mi-red-para-predecir-compra-de-casas\\wandb\\run-20251014_112142-c9jwk3tg\\files\\output.log: There is not enough space on the disk."}
+{"time":"2025-10-14T11:29:46.7974346-06:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.0063411}],"total_operations":1}}
+{"time":"2025-10-14T11:29:47.3060238-06:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-14T11:29:47.4620839-06:00","level":"INFO","msg":"stream: closing","id":"c9jwk3tg"}
+{"time":"2025-10-14T11:29:47.4620839-06:00","level":"INFO","msg":"handler: closed","stream_id":"c9jwk3tg"}
+{"time":"2025-10-14T11:29:47.4805732-06:00","level":"INFO","msg":"sender: closed","stream_id":"c9jwk3tg"}
+{"time":"2025-10-14T11:29:47.4805732-06:00","level":"INFO","msg":"stream: closed","id":"c9jwk3tg"}

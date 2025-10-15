@@ -1,0 +1,1 @@
+{"_step":4,"_wandb":{"runtime":61},"_timestamp":1.760457325778882e+09,"val_loss":0.022269759327173233,"accuracy":0.9745071530342102,"_runtime":61,"loss":0.023725196719169617,"val_accuracy":0.9771000146865845,"best_val_loss":0.022269759327173233,"best_epoch":4,"epoch":4}

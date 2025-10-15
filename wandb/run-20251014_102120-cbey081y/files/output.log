@@ -1,0 +1,89 @@
+c:\Users\rosal\anaconda3\envs\tensor_flow\Lib\site-packages\keras\src\layers\core\dense.py:93: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+Epoch 1/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m11s[0m 2ms/step - accuracy: 0.9140 - loss: 0.0631 - val_accuracy: 0.9855 - val_loss: 0.0139
+Epoch 2/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m9s[0m 2ms/step - accuracy: 0.9907 - loss: 0.0095 - val_accuracy: 0.9962 - val_loss: 0.0036
+Epoch 3/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m9s[0m 2ms/step - accuracy: 0.9969 - loss: 0.0029 - val_accuracy: 0.9966 - val_loss: 0.0026
+Epoch 4/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m9s[0m 2ms/step - accuracy: 0.9977 - loss: 0.0018 - val_accuracy: 0.9976 - val_loss: 0.0018
+Epoch 5/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m9s[0m 2ms/step - accuracy: 0.9981 - loss: 0.0016 - val_accuracy: 0.9977 - val_loss: 0.0017
+Epoch 6/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m9s[0m 2ms/step - accuracy: 0.9983 - loss: 0.0013 - val_accuracy: 0.9978 - val_loss: 0.0017
+Epoch 7/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m9s[0m 2ms/step - accuracy: 0.9987 - loss: 0.0011 - val_accuracy: 0.9978 - val_loss: 0.0015
+Epoch 8/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m9s[0m 2ms/step - accuracy: 0.9989 - loss: 9.2247e-04 - val_accuracy: 0.9978 - val_loss: 0.0014
+Epoch 9/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m9s[0m 2ms/step - accuracy: 0.9987 - loss: 9.3319e-04 - val_accuracy: 0.9984 - val_loss: 0.0013
+Epoch 10/10
+[1m4667/4667[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m9s[0m 2ms/step - accuracy: 0.9992 - loss: 6.9098e-04 - val_accuracy: 0.9984 - val_loss: 0.0011
+Los datos se cargaron exitosamente.
+Forma del conjunto de datos: (200000, 25)
+Información del conjunto de datos:
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 200000 entries, 0 to 199999
+Data columns (total 25 columns):
+ #   Column                   Non-Null Count   Dtype
+---  ------                   --------------   -----
+ 0   property_id              200000 non-null  int64
+ 1   country                  200000 non-null  object
+ 2   city                     200000 non-null  object
+ 3   property_type            200000 non-null  object
+ 4   furnishing_status        200000 non-null  object
+ 5   property_size_sqft       200000 non-null  int64
+ 6   price                    200000 non-null  int64
+ 7   constructed_year         200000 non-null  int64
+ 8   previous_owners          200000 non-null  int64
+ 9   rooms                    200000 non-null  int64
+ 10  bathrooms                200000 non-null  int64
+ 11  garage                   200000 non-null  int64
+ 12  garden                   200000 non-null  int64
+ 13  crime_cases_reported     200000 non-null  int64
+ 14  legal_cases_on_property  200000 non-null  int64
+ 15  customer_salary          200000 non-null  int64
+ 16  loan_amount              200000 non-null  int64
+ 17  loan_tenure_years        200000 non-null  int64
+ 18  monthly_expenses         200000 non-null  int64
+ 19  down_payment             200000 non-null  int64
+ 20  emi_to_income_ratio      200000 non-null  float64
+ 21  satisfaction_score       200000 non-null  int64
+ 22  neighbourhood_rating     200000 non-null  int64
+ 23  connectivity_score       200000 non-null  int64
+ 24  decision                 200000 non-null  int64
+dtypes: float64(1), int64(20), object(4)
+memory usage: 38.1+ MB
+Valores faltantes en cada columna:
+property_id                0
+country                    0
+city                       0
+property_type              0
+furnishing_status          0
+property_size_sqft         0
+price                      0
+constructed_year           0
+previous_owners            0
+rooms                      0
+bathrooms                  0
+garage                     0
+garden                     0
+crime_cases_reported       0
+legal_cases_on_property    0
+customer_salary            0
+loan_amount                0
+loan_tenure_years          0
+monthly_expenses           0
+down_payment               0
+emi_to_income_ratio        0
+satisfaction_score         0
+neighbourhood_rating       0
+connectivity_score         0
+decision                   0
+dtype: int64
+(200000, 76)
+Tamaños:
+Entrenamiento: 140000 (70.00%)
+Prueba:       40000 (20.00%)
+Validación:   20000 (10.00%)

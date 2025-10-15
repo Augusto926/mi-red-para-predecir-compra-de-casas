@@ -1,0 +1,61 @@
+_wandb:
+    value:
+        cli_version: 0.21.4
+        e:
+            r49gt737l2goznmzm82ajt4r8ed3b6pa:
+                codePath: mi-red-definitiva-para-predecir-compra-de-casas.ipynb
+                codePathLocal: mi-red-definitiva-para-predecir-compra-de-casas.ipynb
+                cpu_count: 6
+                cpu_count_logical: 12
+                disk:
+                    /:
+                        total: "128849014784"
+                        used: "128425553920"
+                email: rosalesaugustomp@gmail.com
+                executable: c:\Users\rosal\anaconda3\envs\tensor_flow\python.exe
+                host: LAPTOP-QUMLO35Q
+                memory:
+                    total: "16505962496"
+                os: Windows-10-10.0.22631-SP0
+                program: c:\Users\rosal\Documents\mi-primera-rd\mi-red-para-predecir-compra-de-casas\mi-red-definitiva-para-predecir-compra-de-casas.ipynb
+                python: CPython 3.11.13
+                root: c:\Users\rosal\Documents\mi-primera-rd\mi-red-para-predecir-compra-de-casas
+                startedAt: "2025-10-14T16:42:40.588357Z"
+                writerId: r49gt737l2goznmzm82ajt4r8ed3b6pa
+        m: []
+        python_version: 3.11.13
+        t:
+            "1":
+                - 2
+                - 3
+                - 5
+                - 53
+            "2":
+                - 2
+                - 3
+                - 5
+                - 53
+            "3":
+                - 2
+                - 3
+                - 8
+                - 13
+                - 16
+                - 62
+            "4": 3.11.13
+            "5": 0.21.4
+            "8":
+                - 1
+                - 3
+            "10":
+                - 17
+            "12": 0.21.4
+            "13": windows-amd64
+batch_size:
+    value: 30
+epochs:
+    value: 10
+learning_rate:
+    value: 0.000415635904088324
+optimizer:
+    value: adam

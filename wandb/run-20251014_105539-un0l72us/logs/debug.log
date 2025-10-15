@@ -1,0 +1,5 @@
+2025-10-14 10:55:39,631 INFO    MainThread:4116 [wandb_init.py:setup_run_log_directory():686] Logging user logs to c:\Users\rosal\Documents\mi-primera-rd\mi-red-para-predecir-compra-de-casas\wandb\run-20251014_105539-un0l72us\logs\debug.log
+2025-10-14 10:55:39,631 INFO    MainThread:4116 [wandb_init.py:setup_run_log_directory():687] Logging internal logs to c:\Users\rosal\Documents\mi-primera-rd\mi-red-para-predecir-compra-de-casas\wandb\run-20251014_105539-un0l72us\logs\debug-internal.log
+2025-10-14 10:55:39,631 INFO    MainThread:4116 [wandb_init.py:init():813] calling init triggers
+2025-10-14 10:55:39,632 INFO    MainThread:4116 [wandb_init.py:init():818] wandb.init called with sweep_config: {}
+config: {'learning_rate': 0.000415635904088324, 'epochs': 10, 'batch_size': 30, 'optimizer': 'adam', '_wandb': {}}

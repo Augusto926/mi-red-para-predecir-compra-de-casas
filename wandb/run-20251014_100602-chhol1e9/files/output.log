@@ -1,0 +1,104 @@
+c:\Users\rosal\anaconda3\envs\tensor_flow\Lib\site-packages\keras\src\layers\core\dense.py:93: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+Epoch 1/15
+[1m200/200[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 3ms/step - accuracy: 0.8001 - loss: 0.1467 - val_accuracy: 0.9374 - val_loss: 0.0601
+Epoch 2/15
+[1m200/200[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 2ms/step - accuracy: 0.9461 - loss: 0.0518 - val_accuracy: 0.9562 - val_loss: 0.0393
+Epoch 3/15
+[1m200/200[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 2ms/step - accuracy: 0.9596 - loss: 0.0359 - val_accuracy: 0.9632 - val_loss: 0.0315
+Epoch 4/15
+[1m200/200[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 2ms/step - accuracy: 0.9674 - loss: 0.0288 - val_accuracy: 0.9719 - val_loss: 0.0257
+Epoch 5/15
+[1m200/200[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 2ms/step - accuracy: 0.9748 - loss: 0.0236 - val_accuracy: 0.9771 - val_loss: 0.0217
+Epoch 6/15
+[1m200/200[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 2ms/step - accuracy: 0.9798 - loss: 0.0199 - val_accuracy: 0.9828 - val_loss: 0.0183
+Epoch 7/15
+[1m200/200[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 2ms/step - accuracy: 0.9844 - loss: 0.0171 - val_accuracy: 0.9867 - val_loss: 0.0156
+Epoch 8/15
+[1m200/200[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 2ms/step - accuracy: 0.9877 - loss: 0.0142 - val_accuracy: 0.9889 - val_loss: 0.0133
+Epoch 9/15
+[1m200/200[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 2ms/step - accuracy: 0.9900 - loss: 0.0122 - val_accuracy: 0.9905 - val_loss: 0.0113
+Epoch 10/15
+[1m200/200[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 2ms/step - accuracy: 0.9917 - loss: 0.0103 - val_accuracy: 0.9920 - val_loss: 0.0097
+Epoch 11/15
+[1m200/200[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 2ms/step - accuracy: 0.9929 - loss: 0.0088 - val_accuracy: 0.9929 - val_loss: 0.0084
+Epoch 12/15
+[1m200/200[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 2ms/step - accuracy: 0.9940 - loss: 0.0074 - val_accuracy: 0.9935 - val_loss: 0.0073
+Epoch 13/15
+[1m200/200[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 2ms/step - accuracy: 0.9949 - loss: 0.0063 - val_accuracy: 0.9944 - val_loss: 0.0062
+Epoch 14/15
+[1m200/200[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 3ms/step - accuracy: 0.9958 - loss: 0.0053 - val_accuracy: 0.9956 - val_loss: 0.0053
+Epoch 15/15
+[1m200/200[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 2ms/step - accuracy: 0.9964 - loss: 0.0046 - val_accuracy: 0.9965 - val_loss: 0.0044
+[{"variableName": "X", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_temp", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_test", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_train", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_val", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "df", "type": "pandas", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "pandas.core.frame.DataFrame"}, {"variableName": "hist_5", "type": "dictionary", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "builtins.dict"}, {"variableName": "historia_10", "type": "dictionary", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "builtins.dict"}, {"variableName": "missing_values", "type": "series", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "pandas.core.series.Series"}, {"variableName": "y", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_temp", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_test", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_train", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_val", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}]
+{"type": "pandas", "supportedEngines": ["pandas"], "rawType": "pandas.core.frame.DataFrame"}
+{"id": "76279ffb-8634-472d-a1a5-f992fd7acfc2", "pythonVersion": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]", "isCondaEnv": true, "isPyodideEnv": false, "dependencies": {"installed": {"pandas": "2.3.1"}, "required": {"pandas": "1.2.0"}, "unsatisfied": []}}[{"variableName": "X", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_temp", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_test", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_train", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_val", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "df", "type": "pandas", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "pandas.core.frame.DataFrame"}, {"variableName": "hist_5", "type": "dictionary", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "builtins.dict"}, {"variableName": "historia_10", "type": "dictionary", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "builtins.dict"}, {"variableName": "missing_values", "type": "series", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "pandas.core.series.Series"}, {"variableName": "y", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_temp", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_test", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_train", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_val", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}]
+[{"variableName": "X", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_temp", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_test", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_train", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_val", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "df", "type": "pandas", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "pandas.core.frame.DataFrame"}, {"variableName": "hist_5", "type": "dictionary", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "builtins.dict"}, {"variableName": "historia_10", "type": "dictionary", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "builtins.dict"}, {"variableName": "missing_values", "type": "series", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "pandas.core.series.Series"}, {"variableName": "y", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_temp", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_test", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_train", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_val", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}]
+[{"variableName": "X", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_temp", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_test", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_train", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "X_val", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "df", "type": "pandas", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "pandas.core.frame.DataFrame"}, {"variableName": "hist_5", "type": "dictionary", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "builtins.dict"}, {"variableName": "historia_10", "type": "dictionary", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "builtins.dict"}, {"variableName": "missing_values", "type": "series", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "pandas.core.series.Series"}, {"variableName": "y", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_temp", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_test", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_train", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}, {"variableName": "y_val", "type": "ndarray", "supportedEngines": ["pandas"], "isLocalVariable": false, "rawType": "numpy.ndarray"}]
+Los datos se cargaron exitosamente.
+Forma del conjunto de datos: (200000, 25)
+Información del conjunto de datos:
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 200000 entries, 0 to 199999
+Data columns (total 25 columns):
+ #   Column                   Non-Null Count   Dtype
+---  ------                   --------------   -----
+ 0   property_id              200000 non-null  int64
+ 1   country                  200000 non-null  object
+ 2   city                     200000 non-null  object
+ 3   property_type            200000 non-null  object
+ 4   furnishing_status        200000 non-null  object
+ 5   property_size_sqft       200000 non-null  int64
+ 6   price                    200000 non-null  int64
+ 7   constructed_year         200000 non-null  int64
+ 8   previous_owners          200000 non-null  int64
+ 9   rooms                    200000 non-null  int64
+ 10  bathrooms                200000 non-null  int64
+ 11  garage                   200000 non-null  int64
+ 12  garden                   200000 non-null  int64
+ 13  crime_cases_reported     200000 non-null  int64
+ 14  legal_cases_on_property  200000 non-null  int64
+ 15  customer_salary          200000 non-null  int64
+ 16  loan_amount              200000 non-null  int64
+ 17  loan_tenure_years        200000 non-null  int64
+ 18  monthly_expenses         200000 non-null  int64
+ 19  down_payment             200000 non-null  int64
+ 20  emi_to_income_ratio      200000 non-null  float64
+ 21  satisfaction_score       200000 non-null  int64
+ 22  neighbourhood_rating     200000 non-null  int64
+ 23  connectivity_score       200000 non-null  int64
+ 24  decision                 200000 non-null  int64
+dtypes: float64(1), int64(20), object(4)
+memory usage: 38.1+ MB
+Valores faltantes en cada columna:
+property_id                0
+country                    0
+city                       0
+property_type              0
+furnishing_status          0
+property_size_sqft         0
+price                      0
+constructed_year           0
+previous_owners            0
+rooms                      0
+bathrooms                  0
+garage                     0
+garden                     0
+crime_cases_reported       0
+legal_cases_on_property    0
+customer_salary            0
+loan_amount                0
+loan_tenure_years          0
+monthly_expenses           0
+down_payment               0
+emi_to_income_ratio        0
+satisfaction_score         0
+neighbourhood_rating       0
+connectivity_score         0
+decision                   0
+dtype: int64
+(200000, 76)
+Tamaños:
+Entrenamiento: 140000 (70.00%)
+Prueba:       40000 (20.00%)
+Validación:   20000 (10.00%)
